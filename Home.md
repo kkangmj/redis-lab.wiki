@@ -1,4 +1,4 @@
-### Geospatial Indices
+## Geospatial Indices
 
 - Expiring Geospatial Items
 
