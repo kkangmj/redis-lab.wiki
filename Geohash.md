@@ -1,1 +1,3 @@
-..
+- https://redis.io/commands/geohash/
+- https://www.pubnub.com/learn/glossary/what-is-geohashing/
+- https://medium.com/@bkawk/geohashing-20b282fc9655
